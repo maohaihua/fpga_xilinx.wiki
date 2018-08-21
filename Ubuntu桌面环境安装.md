@@ -11,7 +11,7 @@ OR
 Xface: sudo apt-get install xdm
 桌面环境
 
-sudo apt-get install Ubuntu-desktop
+sudo apt-get install ubuntu-desktop
 OR
 sudo apt-get install kubuntu-desktop
 OR
