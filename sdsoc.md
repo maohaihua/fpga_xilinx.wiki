@@ -1,6 +1,8 @@
 https://blog.csdn.net/lulugay/article/details/83242883
+SDSoC软硬件协同设计流程系列——4.搭建SDSoC Platform
 
 https://blog.csdn.net/long_fly/article/details/78815047
+ZYNQ跑系统 系列（三） SDsoc方式移植linux
 
 https://blog.csdn.net/humanplus/article/details/76417677
 
